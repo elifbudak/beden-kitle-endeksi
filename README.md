@@ -1,6 +1,6 @@
 # BKİ Hesaplayıcı
 
-Sade ve kullanışlı bir Beden Kitle İndeksi hesaplama uygulaması. Vanilla JS ile yazılmıştır, herhangi bir kurulum gerektirmez.
+Sade ve kullanışlı bir Beden Kitle İndeksi hesaplama uygulaması.  JS ile yazılmıştır, herhangi bir kurulum gerektirmez.
 
 ## 🚀 Kurulum
 
