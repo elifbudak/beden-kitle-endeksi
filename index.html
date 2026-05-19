@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>BKİ Hesaplayıcı</title>
+</head>
+<body>
+
+<div class="wrapper">
+
+    <header>
+        <h1>BKİ<span>.</span></h1>
+        <p>Beden Kitle İndeksi Hesaplayıcı</p>
+    </header>
+
+    <div class="card">
+        <div class="field">
+            <label for="boy">Boy (cm)</label>
+            <input type="number" id="boy" class="input" placeholder="örn. 175" min="50" max="250">
+        </div>
+        <div class="field">
+            <label for="kilo">Kilo (kg)</label>
+            <input type="number" id="kilo" class="input" placeholder="örn. 70" min="10" max="300">
+        </div>
+        <button id="hesaplaBtn" class="btn">Hesapla</button>
+    </div>
+
+    <div class="result-card" id="resultCard">
+        <div class="bki-value" id="bkiValue">—</div>
+        <div class="bki-label" id="bkiLabel">—</div>
+        <div class="scale">
+            <div class="scale-bar">
+                <div class="scale-indicator" id="scaleIndicator"></div>
+                <div class="scale-zone zayif">Zayıf<br><span>&lt;18.5</span></div>
+                <div class="scale-zone normal">Normal<br><span>18.5–24.9</span></div>
+                <div class="scale-zone fazla">Fazla<br><span>25–29.9</span></div>
+                <div class="scale-zone obez">Obez<br><span>≥30</span></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="table-card">
+        <h2>BKİ Sınıflandırması</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Kategori</th>
+                    <th>BKİ Aralığı</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Zayıf</td><td>&lt; 18.5</td></tr>
+                <tr><td>Normal</td><td>18.5 – 24.9</td></tr>
+                <tr><td>Fazla Kilolu</td><td>25.0 – 29.9</td></tr>
+                <tr><td>Obez</td><td>≥ 30.0</td></tr>
+            </tbody>
+        </table>
+        <p class="disclaimer">* Bu hesaplama yalnızca bilgi amaçlıdır. Sağlık kararları için bir uzmana danışın.</p>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
